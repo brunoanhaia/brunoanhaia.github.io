@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.0.28](https://github.com///compare/v1.0.27...v1.0.28) (2026-12-24)
+
+### Continuous Integration
+
+* add dependabot configuration for npm and github-actions ([b783257](https://github.com///commit/b7832573c83c336c2a51a390677fae220fc0f074))
 ## [1.0.27](https://github.com///compare/v1.0.24...v1.0.27) (2026-09-07)
 
 ### Features
